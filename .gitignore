@@ -1,0 +1,46 @@
+# -----------------------
+# Python
+# -----------------------
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+build/
+dist/
+
+# -----------------------
+# Virtual Environments
+# -----------------------
+venv/
+venv*
+
+venv311/
+venv311*/
+.env
+.env.*
+
+# -----------------------
+# IDE
+# -----------------------
+.vscode/
+.idea/
+
+# -----------------------
+# OS
+# -----------------------
+.DS_Store
+Thumbs.db
+
+# -----------------------
+# RAG Generated Data
+# -----------------------
+rag_metrics/data/processed/faiss_index.idx
+rag_metrics/data/processed/metadata.json
+
+# Optional: ignore entire processed folder
+# rag_metrics/data/processed/
+
+# -----------------------
+# Logs
+# -----------------------
+*.log
